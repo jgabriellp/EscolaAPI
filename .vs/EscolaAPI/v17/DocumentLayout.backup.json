@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projetos Asp.NET\\TiaLuluApi\\Escola API\\EscolaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{311B09E3-686F-4850-8370-8851D16E8C4A}|EscolaAPI\\EscolaAPI.csproj|d:\\projetos asp.net\\tialuluapi\\escola api\\escolaapi\\escolaapi\\repositories\\alunorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311B09E3-686F-4850-8370-8851D16E8C4A}|EscolaAPI\\EscolaAPI.csproj|solutionrelative:escolaapi\\repositories\\alunorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311B09E3-686F-4850-8370-8851D16E8C4A}|EscolaAPI\\EscolaAPI.csproj|d:\\projetos asp.net\\tialuluapi\\escola api\\escolaapi\\escolaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311B09E3-686F-4850-8370-8851D16E8C4A}|EscolaAPI\\EscolaAPI.csproj|solutionrelative:escolaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311B09E3-686F-4850-8370-8851D16E8C4A}|EscolaAPI\\EscolaAPI.csproj|d:\\projetos asp.net\\tialuluapi\\escola api\\escolaapi\\escolaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{311B09E3-686F-4850-8370-8851D16E8C4A}|EscolaAPI\\EscolaAPI.csproj|solutionrelative:escolaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlunoRepository.cs",
+              "DocumentMoniker": "D:\\Projetos Asp.NET\\TiaLuluApi\\Escola API\\EscolaAPI\\EscolaAPI\\Repositories\\AlunoRepository.cs",
+              "RelativeDocumentMoniker": "EscolaAPI\\Repositories\\AlunoRepository.cs",
+              "ToolTip": "D:\\Projetos Asp.NET\\TiaLuluApi\\Escola API\\EscolaAPI\\EscolaAPI\\Repositories\\AlunoRepository.cs",
+              "RelativeToolTip": "EscolaAPI\\Repositories\\AlunoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:46:54.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projetos Asp.NET\\TiaLuluApi\\Escola API\\EscolaAPI\\EscolaAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EscolaAPI\\appsettings.json",
+              "ToolTip": "D:\\Projetos Asp.NET\\TiaLuluApi\\Escola API\\EscolaAPI\\EscolaAPI\\appsettings.json",
+              "RelativeToolTip": "EscolaAPI\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T15:40:14.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projetos Asp.NET\\TiaLuluApi\\Escola API\\EscolaAPI\\EscolaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EscolaAPI\\Program.cs",
+              "ToolTip": "D:\\Projetos Asp.NET\\TiaLuluApi\\Escola API\\EscolaAPI\\EscolaAPI\\Program.cs",
+              "RelativeToolTip": "EscolaAPI\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:55:43.392Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
